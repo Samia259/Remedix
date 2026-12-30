@@ -1,0 +1,9 @@
+# Uploaded prescriptions are private user data
+uploads/prescriptions/*
+!uploads/prescriptions/.htaccess
+!uploads/prescriptions/sample-prescription.png
+assets/img/products/*
+!assets/img/products/.gitkeep
+.vscode/
+.DS_Store
+Thumbs.db
